@@ -1,0 +1,20 @@
+{
+  "name": "atwc",
+  "package": "atwc",
+  "version": "1.0.0",
+  "title": "مكتبة atwc للغة APL",
+  "description": "مكتبة atwc للغة APL. كلمات عربية للغة APL تلف حزمة atwc.",
+  "entry": "atwc_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "atwc"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "atwc"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-atwc"
+}
